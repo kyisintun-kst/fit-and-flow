@@ -6,6 +6,20 @@ front VLM, an exercise/phase-conditioned denoising autoencoder, and a back LLM.
 The app supports an uploaded video and a browser webcam. Its main display shows
 only **Exercise** and **Coaching**, with `...` while fresh feedback is unavailable.
 
+## Demo Video
+
+Recorded demonstration of Fit&Flow exercise recognition and coaching.
+
+
+
+https://github.com/user-attachments/assets/a2a544c1-9140-4172-974c-789ef045a98a
+
+
+
+https://github.com/user-attachments/assets/2607e500-6336-407f-a57e-dc6e026225b2
+
+
+
 ## Model release
 
 - Public model bundle: [crystalseok/fit-and-flow](https://huggingface.co/crystalseok/fit-and-flow)
